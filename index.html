@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c3758">
+  <title>คำสั่งแต่งตั้งคณะกรรมการบริหารหลักสูตรสถานศึกษา ปีการศึกษา 2569 สำนักงานเขตพื้นที่การศึกษาประถมศึกษาสกลนคร เขต 2</title>
+  <style>
+    :root {
+      --ink: #112f46;
+      --muted: #5c7181;
+      --paper: #f5faf9;
+      --surface: #ffffff;
+      --line: #dbe8e6;
+      --blue: #0c3758;
+      --teal: #007f7a;
+      --mint: #dff4ed;
+      --gold: #f1bb58;
+      --coral: #d8785f;
+      --shadow: 0 16px 40px rgba(17, 47, 70, 0.10);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      color: var(--ink);
+      font-family: "Leelawadee UI", "Noto Sans Thai", Tahoma, system-ui, sans-serif;
+      background:
+        radial-gradient(circle at 9% 8%, rgba(104, 191, 176, 0.18), transparent 27rem),
+        radial-gradient(circle at 91% 31%, rgba(241, 187, 88, 0.14), transparent 28rem),
+        var(--paper);
+    }
+
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    a { color: inherit; }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 28px 24px 86px;
+      color: #fff;
+      background:
+        linear-gradient(121deg, rgba(4, 47, 76, 0.98), rgba(12, 91, 109, 0.96)),
+        var(--blue);
+    }
+    .hero::before,
+    .hero::after {
+      position: absolute;
+      border-radius: 50%;
+      content: "";
+      pointer-events: none;
+    }
+    .hero::before {
+      width: 420px;
+      height: 420px;
+      top: -260px;
+      right: -88px;
+      border: 1px solid rgba(255, 255, 255, 0.21);
+      box-shadow: 0 0 0 54px rgba(255, 255, 255, 0.055), 0 0 0 111px rgba(255, 255, 255, 0.04);
+    }
+    .hero::after {
+      width: 310px;
+      height: 310px;
+      bottom: -248px;
+      left: 20%;
+      background: rgba(241, 187, 88, 0.24);
+    }
+    .hero-inner { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 20px;
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 0.9rem;
+      letter-spacing: 0.02em;
+    }
+    .seal {
+      display: grid;
+      width: 38px;
+      height: 38px;
+      place-items: center;
+      border: 1px solid rgba(255,255,255,.48);
+      border-radius: 50%;
+      color: #fff5d9;
+      font-weight: 700;
+      font-size: 0.74rem;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      max-width: 980px;
+      margin-bottom: 14px;
+      font-size: clamp(1.65rem, 3.2vw, 2.85rem);
+      line-height: 1.28;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+    .hero-copy { max-width: 760px; margin: 0; color: rgba(255,255,255,.83); line-height: 1.65; }
+
+    .page { max-width: 1180px; margin: -50px auto 0; padding: 0 24px 56px; position: relative; }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .stat {
+      min-height: 132px;
+      padding: 19px 18px;
+      border: 1px solid rgba(219, 232, 230, 0.9);
+      border-radius: 18px;
+      background: rgba(255,255,255,.94);
+      box-shadow: var(--shadow);
+    }
+    .stat-label { display: block; color: var(--muted); font-size: .88rem; }
+    .stat strong { display: block; margin: 7px 0 3px; font-size: 2.15rem; line-height: 1; letter-spacing: -0.04em; }
+    .stat small { color: var(--muted); font-size: .8rem; }
+    .stat:nth-child(1) strong { color: var(--blue); }
+    .stat:nth-child(2) strong { color: var(--teal); }
+    .stat:nth-child(3) strong { color: #9a6618; }
+    .stat:nth-child(4) strong { color: #a44a35; }
+
+    .section-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(300px, .65fr); gap: 22px; margin-top: 24px; }
+    .panel {
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: rgba(255,255,255,.96);
+      box-shadow: 0 12px 30px rgba(17, 47, 70, .065);
+    }
+    .panel-heading { padding: 22px 23px 0; }
+    .panel-heading h2 { margin-bottom: 5px; font-size: 1.15rem; }
+    .panel-heading p { margin-bottom: 0; color: var(--muted); font-size: .9rem; line-height: 1.55; }
+
+    .formats { padding: 22px 23px 24px; }
+    .format-row { display: grid; grid-template-columns: 92px 1fr 40px; align-items: center; gap: 12px; margin-top: 15px; }
+    .format-label { color: var(--ink); font-size: .92rem; }
+    .bar-track { height: 13px; overflow: hidden; border-radius: 999px; background: #eaf2f0; }
+    .bar-fill { height: 100%; border-radius: inherit; background: var(--teal); }
+    .format-row:nth-child(2) .bar-fill { background: var(--blue); }
+    .format-row:nth-child(3) .bar-fill { background: var(--gold); }
+    .format-value { text-align: right; color: var(--muted); font-size: .88rem; font-variant-numeric: tabular-nums; }
+    .readability-note {
+      display: grid;
+      grid-template-columns: 50px 1fr;
+      gap: 14px;
+      align-items: center;
+      margin: 8px 23px 22px;
+      padding: 15px;
+      border-radius: 14px;
+      background: var(--mint);
+    }
+    .readability-note strong { display: block; color: var(--blue); font-size: 1.5rem; line-height: 1; }
+    .readability-note p { margin: 2px 0 0; color: #355d65; font-size: .83rem; line-height: 1.45; }
+
+    .reference { padding-bottom: 20px; }
+    .reference-meta { margin: 17px 22px 16px; padding: 16px; border-left: 4px solid var(--gold); border-radius: 0 12px 12px 0; background: #fff9ed; }
+    .reference-meta .tag { display: inline-block; margin-bottom: 7px; color: #7b571d; font-size: .75rem; font-weight: 700; letter-spacing: .04em; }
+    .reference-meta strong { display: block; font-size: 1rem; }
+    .reference-meta p { margin: 5px 0 0; color: #665941; font-size: .85rem; line-height: 1.5; }
+    .duty-list { list-style: none; padding: 0 22px; margin: 0; }
+    .duty-list li { display: flex; gap: 10px; padding: 11px 0; border-top: 1px solid var(--line); color: #385062; font-size: .88rem; line-height: 1.5; }
+    .duty-icon { flex: 0 0 22px; color: var(--teal); font-weight: 700; }
+
+    .explorer { margin-top: 22px; }
+    .explorer-top { display: flex; align-items: end; justify-content: space-between; gap: 20px; padding: 22px 23px 18px; }
+    .explorer-top h2 { margin-bottom: 5px; font-size: 1.18rem; }
+    .explorer-top p { margin-bottom: 0; color: var(--muted); font-size: .9rem; }
+    .file-count { color: var(--teal); font-size: .88rem; font-weight: 700; white-space: nowrap; }
+    .explorer-tools { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px; padding: 0 23px 18px; border-bottom: 1px solid var(--line); }
+    .search { position: relative; }
+    .search svg { position: absolute; top: 50%; left: 14px; width: 19px; height: 19px; transform: translateY(-50%); color: var(--muted); }
+    .search input { width: 100%; padding: 12px 13px 12px 43px; border: 1px solid #cbdcd9; border-radius: 12px; outline: none; color: var(--ink); background: #fcfefd; }
+    .search input:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(0, 127, 122, .15); }
+    .filter-tabs { display: flex; flex-wrap: wrap; gap: 7px; }
+    .filter-tab { padding: 9px 11px; border: 1px solid #cfe0dc; border-radius: 10px; color: #41616a; background: #fff; font-size: .84rem; }
+    .filter-tab[aria-pressed="true"] { border-color: var(--blue); color: #fff; background: var(--blue); }
+    .document-layout { display: grid; grid-template-columns: minmax(0, 1fr) 310px; gap: 0; }
+    .document-list { min-width: 0; padding: 12px; }
+    .document-card {
+      display: grid;
+      grid-template-columns: 42px minmax(0, 1fr) auto;
+      align-items: center;
+      width: 100%;
+      gap: 13px;
+      padding: 13px 12px;
+      border: 1px solid transparent;
+      border-radius: 13px;
+      color: inherit;
+      text-align: left;
+      background: transparent;
+    }
+    .document-card:hover, .document-card:focus-visible, .document-card.is-selected { border-color: #a7d5ce; background: #f1faf7; outline: none; }
+    .file-type { display: grid; width: 39px; height: 42px; place-items: center; border-radius: 10px; color: var(--blue); background: #e9f1f7; font-size: .67rem; font-weight: 800; letter-spacing: .03em; }
+    .file-type.docx { color: #05716c; background: #e2f5ee; }
+    .file-type.pdf { color: #a34b34; background: #faebe7; }
+    .doc-title { overflow: hidden; margin-bottom: 3px; font-size: .94rem; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+    .doc-meta { overflow: hidden; color: var(--muted); font-size: .79rem; text-overflow: ellipsis; white-space: nowrap; }
+    .doc-status { color: #3f6269; font-size: .78rem; text-align: right; white-space: nowrap; }
+    .empty { padding: 42px 16px; color: var(--muted); text-align: center; }
+    .load-more-wrap { padding: 4px 12px 16px; text-align: center; }
+    .load-more { padding: 10px 16px; border: 1px solid #91c9bf; border-radius: 10px; color: var(--teal); background: #fff; font-weight: 700; }
+    .load-more:hover, .load-more:focus-visible { background: #edfaf6; outline: 3px solid rgba(0,127,122,.14); }
+
+    .details { padding: 20px; border-left: 1px solid var(--line); background: linear-gradient(180deg, #f5faf8, #ecf6f4); }
+    .detail-caption { margin: 0 0 9px; color: var(--teal); font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+    .details h3 { margin-bottom: 15px; font-size: 1.1rem; line-height: 1.4; }
+    .detail-meta { display: grid; gap: 10px; margin: 0; }
+    .detail-meta div { padding-bottom: 10px; border-bottom: 1px solid #d5e6e1; }
+    .detail-meta dt { margin-bottom: 2px; color: var(--muted); font-size: .75rem; }
+    .detail-meta dd { margin: 0; color: var(--ink); font-size: .9rem; line-height: 1.45; }
+    .source-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 18px; padding: 9px 11px; border-radius: 10px; color: #fff; background: var(--blue); font-size: .84rem; font-weight: 700; text-decoration: none; }
+    .source-link:hover, .source-link:focus-visible { background: #075071; outline: 3px solid rgba(12,55,88,.18); }
+    .detail-footnote { margin: 15px 0 0; color: var(--muted); font-size: .76rem; line-height: 1.55; }
+
+    footer { margin-top: 25px; color: #607881; font-size: .8rem; line-height: 1.6; text-align: center; }
+    footer strong { color: #48636e; }
+
+    @media (max-width: 900px) {
+      .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .section-grid { grid-template-columns: 1fr; }
+      .document-layout { grid-template-columns: 1fr; }
+      .details { border-top: 1px solid var(--line); border-left: 0; }
+    }
+    @media (max-width: 620px) {
+      .hero { padding: 20px 16px 72px; }
+      .page { margin-top: -42px; padding: 0 16px 36px; }
+      .stat-grid { gap: 10px; }
+      .stat { min-height: 116px; padding: 15px 14px; border-radius: 15px; }
+      .stat strong { font-size: 1.78rem; }
+      .explorer-top, .explorer-tools { padding-right: 16px; padding-left: 16px; }
+      .explorer-top { align-items: start; flex-direction: column; gap: 5px; }
+      .explorer-tools { grid-template-columns: 1fr; }
+      .document-card { grid-template-columns: 39px minmax(0, 1fr); }
+      .doc-status { display: none; }
+      .doc-title, .doc-meta { white-space: normal; }
+      .panel-heading { padding-right: 17px; padding-left: 17px; }
+      .formats { padding-right: 17px; padding-left: 17px; }
+      .readability-note { margin-right: 17px; margin-left: 17px; }
+      .reference-meta, .duty-list { margin-right: 17px; margin-left: 17px; padding-right: 0; padding-left: 0; }
+      .reference-meta { padding: 14px; }
+      .detail-caption { font-size: .7rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow"><span class="seal" aria-hidden="true">สพป.</span>สำนักงานเขตพื้นที่การศึกษาประถมศึกษาสกลนคร เขต 2</p>
+      <h1>คำสั่งแต่งตั้งคณะกรรมการบริหารหลักสูตรสถานศึกษา<br>ปีการศึกษา 2569</h1>
+      <p class="hero-copy">ภาพรวมเอกสารคำสั่งแต่งตั้งคณะกรรมการบริหารหลักสูตรและงานวิชาการสถานศึกษาขั้นพื้นฐาน พร้อมค้นหาและดูรายละเอียดเอกสารต้นฉบับได้จากจุดเดียว</p>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="stat-grid" aria-label="ภาพรวมเอกสาร">
+      <article class="stat"><span class="stat-label">ไฟล์ข้อมูลทั้งหมด</span><strong id="files-count">–</strong><small>เอกสารคำสั่งในชุดข้อมูล</small></article>
+      <article class="stat"><span class="stat-label">เอกสาร Word</span><strong id="word-count">–</strong><small>.doc และ .docx</small></article>
+      <article class="stat"><span class="stat-label">คำสั่งที่อ่านเลขได้</span><strong id="orders-count">–</strong><small>จากไฟล์ .docx</small></article>
+      <article class="stat"><span class="stat-label">รายชื่อในตาราง</span><strong id="committee-count">–</strong><small>จากตาราง .docx ที่อ่านได้</small></article>
+    </section>
+
+    <section class="section-grid" aria-label="สรุปข้อมูลและประเด็นกำกับ">
+      <article class="panel">
+        <div class="panel-heading">
+          <h2>โครงสร้างแฟ้มเอกสาร</h2>
+          <p>แสดงจำนวนไฟล์ตามรูปแบบที่อยู่ในชุดข้อมูล</p>
+        </div>
+        <div class="formats" id="format-chart" role="img" aria-label="กราฟจำนวนไฟล์แยกตามรูปแบบ"></div>
+        <div class="readability-note">
+          <strong id="readable-ratio">–</strong>
+          <p><b>ไฟล์ .docx ที่ระบุเลขคำสั่งได้</b><br><span id="readable-description">–</span></p>
+        </div>
+      </article>
+
+      <aside class="panel reference" aria-label="ประเด็นกำกับจากคำสั่งอ้างอิง">
+        <div class="panel-heading">
+          <h2>ประเด็นกำกับจากคำสั่งอ้างอิง</h2>
+          <p>สรุปจากคำสั่งโรงเรียนบ้านโคกสีไค</p>
+        </div>
+        <div class="reference-meta">
+          <span class="tag">คำสั่งอ้างอิง</span>
+          <strong id="reference-order">–</strong>
+          <p id="reference-detail">–</p>
+        </div>
+        <ul class="duty-list">
+          <li><span class="duty-icon" aria-hidden="true">01</span><span>กำหนดบทบาทหน้าที่ของคณะกรรมการไว้ <b id="duty-count">–</b> ประการ</span></li>
+          <li><span class="duty-icon" aria-hidden="true">02</span><span>ให้มีการประชุม <b id="meeting-frequency">–</b></span></li>
+          <li><span class="duty-icon" aria-hidden="true">03</span><span>ใช้ผลติดตามและประเมินเพื่อพัฒนาหลักสูตรในปีการศึกษาถัดไป</span></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="panel explorer" aria-labelledby="explorer-heading">
+      <div class="explorer-top">
+        <div>
+          <h2 id="explorer-heading">ค้นหาเอกสารคำสั่ง</h2>
+          <p>เลือกเอกสารเพื่อดูข้อมูลที่อ่านได้และเปิดไฟล์ต้นฉบับ</p>
+        </div>
+        <span class="file-count" id="result-count" aria-live="polite">–</span>
+      </div>
+      <div class="explorer-tools">
+        <label class="search" for="search-input">
+          <span class="sr-only">ค้นหาชื่อโรงเรียน ชื่อไฟล์ หรือเลขคำสั่ง</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="6"></circle><path d="m16 16 4 4"></path></svg>
+          <input id="search-input" type="search" placeholder="พิมพ์ชื่อโรงเรียน ชื่อไฟล์ หรือเลขคำสั่ง">
+        </label>
+        <div class="filter-tabs" role="group" aria-label="กรองตามรูปแบบข้อมูล">
+          <button class="filter-tab" type="button" data-filter="all" aria-pressed="true">ทั้งหมด</button>
+          <button class="filter-tab" type="button" data-filter="docx" aria-pressed="false">.docx</button>
+          <button class="filter-tab" type="button" data-filter="doc" aria-pressed="false">.doc</button>
+          <button class="filter-tab" type="button" data-filter="numbered" aria-pressed="false">อ่านเลขคำสั่งได้</button>
+        </div>
+      </div>
+      <div class="document-layout">
+        <div>
+          <div class="document-list" id="document-list" aria-live="polite"></div>
+          <div class="load-more-wrap"><button id="load-more" class="load-more" type="button">แสดงรายการเพิ่มเติม</button></div>
+        </div>
+        <aside class="details" id="details" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <footer>
+      <strong>หมายเหตุการอ่านข้อมูล:</strong> ชื่อไฟล์และชนิดไฟล์มาจากเอกสารทุกฉบับในโฟลเดอร์นี้; เลขคำสั่งและจำนวนรายชื่ออ่านจากโครงสร้างไฟล์ .docx เท่านั้น เพื่อคงความถูกต้องของข้อมูลต้นฉบับ
+    </footer>
+  </main>
+
+  <script src="dashboard-data.js"></script>
+  <script>
+    (() => {
+      const data = window.DASHBOARD_DATA;
+      const { summary, reference, entries } = data;
+      const state = { filter: "all", query: "", limit: 14, selected: null };
+      const elements = {
+        list: document.getElementById("document-list"),
+        details: document.getElementById("details"),
+        resultCount: document.getElementById("result-count"),
+        loadMore: document.getElementById("load-more"),
+        search: document.getElementById("search-input"),
+        tabs: Array.from(document.querySelectorAll(".filter-tab")),
+      };
+
+      const thaiNumber = new Intl.NumberFormat("th-TH");
+      const escapeHtml = (value) => String(value ?? "").replace(/[&<>'"]/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;" })[character]);
+      const normalized = (value) => String(value ?? "").toLocaleLowerCase("th-TH").replace(/\s+/g, " ").trim();
+      const fileLink = (file) => encodeURI("../" + file);
+
+      function setSummary() {
+        document.getElementById("files-count").textContent = thaiNumber.format(summary.files);
+        document.getElementById("word-count").textContent = thaiNumber.format(summary.wordFiles);
+        document.getElementById("orders-count").textContent = thaiNumber.format(summary.ordersRead);
+        document.getElementById("committee-count").textContent = thaiNumber.format(summary.committeeRows);
+        document.getElementById("readable-ratio").textContent = `${thaiNumber.format(summary.ordersRead)}/${thaiNumber.format(summary.docxFiles)}`;
+        document.getElementById("readable-description").textContent = `จำนวนคำสั่งไม่ซ้ำ ${thaiNumber.format(summary.uniqueOrdersRead)} เลข`;
+        document.getElementById("reference-order").textContent = `ที่ ${reference.order}`;
+        document.getElementById("reference-detail").textContent = `${reference.school} • มีผล ${reference.effectiveDate}`;
+        document.getElementById("duty-count").textContent = thaiNumber.format(reference.duties);
+        document.getElementById("meeting-frequency").textContent = reference.meetings;
+
+        const chartItems = [
+          ["เอกสาร .doc", summary.docFiles],
+          ["เอกสาร .docx", summary.docxFiles],
+          ["เอกสาร PDF", summary.pdfFiles],
+        ];
+        const maximum = Math.max(...chartItems.map(([, value]) => value));
+        const chart = document.getElementById("format-chart");
+        chart.innerHTML = chartItems.map(([label, value]) => `
+          <div class="format-row">
+            <span class="format-label">${label}</span>
+            <div class="bar-track" aria-hidden="true"><div class="bar-fill" style="width:${Math.max(2, (value / maximum) * 100)}%"></div></div>
+            <span class="format-value">${thaiNumber.format(value)}</span>
+          </div>`).join("");
+      }
+
+      function filteredEntries() {
+        const query = normalized(state.query);
+        return entries.filter((entry) => {
+          const matchesFilter = state.filter === "all"
+            || entry.format === state.filter
+            || (state.filter === "numbered" && entry.orderNo !== null);
+          const haystack = normalized(`${entry.school} ${entry.file} ${entry.orderNo ?? ""}`);
+          return matchesFilter && (!query || haystack.includes(query));
+        });
+      }
+
+      function entryMeta(entry) {
+        if (entry.orderNo !== null) return `คำสั่งที่ ${entry.orderNo}/2569`;
+        if (entry.format === "docx") return "ไม่พบเลขคำสั่งในส่วนหัวที่อ่านได้";
+        return "อ่านรายละเอียดจากไฟล์ .doc ได้เมื่อเปิดเอกสาร";
+      }
+
+      function entryStatus(entry) {
+        if (entry.committeeRows) return `${thaiNumber.format(entry.committeeRows)} รายชื่อ`;
+        if (entry.format === "pdf") return "คำสั่งอ้างอิง";
+        return entry.format === "docx" ? "ไม่มีตาราง" : "เอกสาร Word";
+      }
+
+      function renderDetails(entry) {
+        if (!entry) {
+          elements.details.innerHTML = `
+            <p class="detail-caption">คำสั่งอ้างอิง</p>
+            <h3>ที่ ${reference.order}<br>${escapeHtml(reference.school)}</h3>
+            <dl class="detail-meta">
+              <div><dt>มีผลใช้บังคับ</dt><dd>${escapeHtml(reference.effectiveDate)}</dd></div>
+              <div><dt>สาระสำคัญ</dt><dd>แต่งตั้งคณะกรรมการบริหารหลักสูตรและงานวิชาการสถานศึกษาขั้นพื้นฐาน</dd></div>
+              <div><dt>การประชุม</dt><dd>${escapeHtml(reference.meetings)}</dd></div>
+            </dl>
+            <a class="source-link" href="${fileLink(reference.file)}" target="_blank" rel="noopener">เปิดคำสั่งอ้างอิง <span aria-hidden="true">↗</span></a>
+            <p class="detail-footnote">เลือกชื่อเอกสารจากรายการด้านซ้ายเพื่อดูข้อมูลที่อ่านได้ในแฟ้มฉบับนั้น</p>`;
+          return;
+        }
+        const numberText = entry.orderNo !== null ? `${entry.orderNo}/2569` : "—";
+        const committeeText = entry.committeeRows ? `${thaiNumber.format(entry.committeeRows)} รายชื่อในตาราง` : (entry.format === "docx" ? "ไม่พบตารางรายชื่อ" : "ไม่ได้อ่านโครงสร้างรายชื่อจากรูปแบบ .doc");
+        elements.details.innerHTML = `
+          <p class="detail-caption">ข้อมูลเอกสารที่เลือก</p>
+          <h3>${escapeHtml(entry.school)}</h3>
+          <dl class="detail-meta">
+            <div><dt>ชื่อแฟ้ม</dt><dd>${escapeHtml(entry.file)}</dd></div>
+            <div><dt>รูปแบบเอกสาร</dt><dd>.${escapeHtml(entry.format)}</dd></div>
+            <div><dt>เลขคำสั่งที่อ่านได้</dt><dd>${escapeHtml(numberText)}</dd></div>
+            <div><dt>ข้อมูลรายชื่อคณะกรรมการ</dt><dd>${escapeHtml(committeeText)}</dd></div>
+          </dl>
+          <a class="source-link" href="${fileLink(entry.file)}" target="_blank" rel="noopener">เปิดเอกสารต้นฉบับ <span aria-hidden="true">↗</span></a>
+          <p class="detail-footnote">ข้อมูลแสดงจากชื่อแฟ้มและโครงสร้างเอกสารที่อ่านได้ ไม่ได้แก้ไขเนื้อหาในต้นฉบับ</p>`;
+      }
+
+      function renderList() {
+        const results = filteredEntries();
+        const visible = results.slice(0, state.limit);
+        elements.resultCount.textContent = `พบ ${thaiNumber.format(results.length)} รายการ`;
+        if (visible.length === 0) {
+          elements.list.innerHTML = '<p class="empty">ไม่พบเอกสารที่ตรงกับคำค้นหา</p>';
+        } else {
+          elements.list.innerHTML = visible.map((entry) => {
+            const selected = state.selected?.file === entry.file;
+            return `
+              <button class="document-card ${selected ? "is-selected" : ""}" type="button" data-file="${escapeHtml(entry.file)}" aria-pressed="${selected}">
+                <span class="file-type ${escapeHtml(entry.format)}">${escapeHtml(entry.format.toUpperCase())}</span>
+                <span><span class="doc-title">${escapeHtml(entry.school)}</span><span class="doc-meta">${escapeHtml(entryMeta(entry))}</span></span>
+                <span class="doc-status">${escapeHtml(entryStatus(entry))}</span>
+              </button>`;
+          }).join("");
+        }
+        elements.loadMore.hidden = results.length <= state.limit;
+        elements.list.querySelectorAll(".document-card").forEach((button) => {
+          button.addEventListener("click", () => {
+            state.selected = entries.find((entry) => entry.file === button.dataset.file) || null;
+            renderDetails(state.selected);
+            renderList();
+          });
+        });
+      }
+
+      elements.search.addEventListener("input", (event) => {
+        state.query = event.target.value;
+        state.limit = 14;
+        state.selected = null;
+        renderDetails(null);
+        renderList();
+      });
+
+      elements.tabs.forEach((button) => {
+        button.addEventListener("click", () => {
+          state.filter = button.dataset.filter;
+          state.limit = 14;
+          state.selected = null;
+          elements.tabs.forEach((tab) => tab.setAttribute("aria-pressed", String(tab === button)));
+          renderDetails(null);
+          renderList();
+        });
+      });
+
+      elements.loadMore.addEventListener("click", () => {
+        state.limit += 14;
+        renderList();
+      });
+
+      setSummary();
+      renderDetails(null);
+      renderList();
+    })();
+  </script>
+</body>
+</html>
